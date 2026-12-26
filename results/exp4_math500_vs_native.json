@@ -1,0 +1,866 @@
+{
+  "math_6b_k1_on_math24": {
+    "strict_acc": 0.7083,
+    "raw_acc": 0.7083,
+    "loop_rate": 0.2083,
+    "median_tok_s": 21.4
+  },
+  "math_6b_k1_on_math500": {
+    "n": 30,
+    "strict_acc": 0.2667,
+    "raw_acc": 0.2667,
+    "loop_rate": 0.6667,
+    "mean_tokens": 513.0,
+    "median_tok_s": 22.8,
+    "by_level": {
+      "L1": {
+        "n": 6,
+        "strict_acc": 0.3333,
+        "raw_acc": 0.3333,
+        "loop_rate": 0.5
+      },
+      "L2": {
+        "n": 6,
+        "strict_acc": 0.5,
+        "raw_acc": 0.5,
+        "loop_rate": 0.5
+      },
+      "L3": {
+        "n": 6,
+        "strict_acc": 0.3333,
+        "raw_acc": 0.3333,
+        "loop_rate": 0.5
+      },
+      "L4": {
+        "n": 6,
+        "strict_acc": 0.1667,
+        "raw_acc": 0.1667,
+        "loop_rate": 0.8333
+      },
+      "L5": {
+        "n": 6,
+        "strict_acc": 0.0,
+        "raw_acc": 0.0,
+        "loop_rate": 1.0
+      }
+    }
+  },
+  "math_6b_k1_rows": [
+    {
+      "idx": 0,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "1",
+      "gen_tokens": 640,
+      "tok_s": 22.9
+    },
+    {
+      "idx": 1,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "2000",
+      "gold": "2000",
+      "gen_tokens": 249,
+      "tok_s": 21.9
+    },
+    {
+      "idx": 2,
+      "level": 1,
+      "subject": "Prealgebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "\\text{east}",
+      "gen_tokens": 640,
+      "tok_s": 23.7
+    },
+    {
+      "idx": 3,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": "50",
+      "gold": "10",
+      "gen_tokens": 245,
+      "tok_s": 19.4
+    },
+    {
+      "idx": 4,
+      "level": 1,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "-2,1",
+      "gen_tokens": 640,
+      "tok_s": 20.7
+    },
+    {
+      "idx": 5,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "k=1",
+      "gold": "1",
+      "gen_tokens": 157,
+      "tok_s": 21.5
+    },
+    {
+      "idx": 6,
+      "level": 2,
+      "subject": "Geometry",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "4",
+      "gen_tokens": 640,
+      "tok_s": 23.9
+    },
+    {
+      "idx": 7,
+      "level": 2,
+      "subject": "Counting & Probability",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "1260",
+      "gen_tokens": 640,
+      "tok_s": 23.4
+    },
+    {
+      "idx": 8,
+      "level": 2,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "3",
+      "gold": "3",
+      "gen_tokens": 86,
+      "tok_s": 20.5
+    },
+    {
+      "idx": 9,
+      "level": 2,
+      "subject": "Prealgebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "12",
+      "gen_tokens": 640,
+      "tok_s": 23.5
+    },
+    {
+      "idx": 10,
+      "level": 2,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "12",
+      "gold": "12",
+      "gen_tokens": 466,
+      "tok_s": 21.4
+    },
+    {
+      "idx": 11,
+      "level": 2,
+      "subject": "Intermediate Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "16",
+      "gold": "16",
+      "gen_tokens": 370,
+      "tok_s": 21.7
+    },
+    {
+      "idx": 12,
+      "level": 3,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+      "gen_tokens": 640,
+      "tok_s": 22.2
+    },
+    {
+      "idx": 13,
+      "level": 3,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "-128",
+      "gold": "-128",
+      "gen_tokens": 143,
+      "tok_s": 17.5
+    },
+    {
+      "idx": 14,
+      "level": 3,
+      "subject": "Prealgebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "2",
+      "gold": "2",
+      "gen_tokens": 215,
+      "tok_s": 14.8
+    },
+    {
+      "idx": 15,
+      "level": 3,
+      "subject": "Geometry",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "2",
+      "gen_tokens": 640,
+      "tok_s": 22.3
+    },
+    {
+      "idx": 16,
+      "level": 3,
+      "subject": "Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "6+9i",
+      "gen_tokens": 640,
+      "tok_s": 23.0
+    },
+    {
+      "idx": 17,
+      "level": 3,
+      "subject": "Intermediate Algebra",
+      "clean": true,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": "10",
+      "gold": "50",
+      "gen_tokens": 407,
+      "tok_s": 21.2
+    },
+    {
+      "idx": 18,
+      "level": 4,
+      "subject": "Prealgebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "116",
+      "gen_tokens": 640,
+      "tok_s": 23.5
+    },
+    {
+      "idx": 19,
+      "level": 4,
+      "subject": "Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "81",
+      "gen_tokens": 640,
+      "tok_s": 23.8
+    },
+    {
+      "idx": 20,
+      "level": 4,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "[-2,\\,7]",
+      "gold": "x \\in [-2,7]",
+      "gen_tokens": 253,
+      "tok_s": 21.5
+    },
+    {
+      "idx": 21,
+      "level": 4,
+      "subject": "Precalculus",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "\\frac{9}{256}",
+      "gen_tokens": 640,
+      "tok_s": 23.3
+    },
+    {
+      "idx": 22,
+      "level": 4,
+      "subject": "Precalculus",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "11 \\sqrt{5} + 11",
+      "gen_tokens": 640,
+      "tok_s": 23.4
+    },
+    {
+      "idx": 23,
+      "level": 4,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "(1,-16,-4,43)",
+      "gen_tokens": 640,
+      "tok_s": 23.2
+    },
+    {
+      "idx": 24,
+      "level": 5,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "\\{1\\pm\\sqrt{5},-2\\}",
+      "gen_tokens": 640,
+      "tok_s": 23.6
+    },
+    {
+      "idx": 25,
+      "level": 5,
+      "subject": "Geometry",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "145^\\circ",
+      "gen_tokens": 640,
+      "tok_s": 22.8
+    },
+    {
+      "idx": 26,
+      "level": 5,
+      "subject": "Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "\\$18.90",
+      "gen_tokens": 640,
+      "tok_s": 22.7
+    },
+    {
+      "idx": 27,
+      "level": 5,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "-1",
+      "gen_tokens": 640,
+      "tok_s": 21.8
+    },
+    {
+      "idx": 28,
+      "level": 5,
+      "subject": "Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "10",
+      "gen_tokens": 640,
+      "tok_s": 22.9
+    },
+    {
+      "idx": 29,
+      "level": 5,
+      "subject": "Counting & Probability",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "1940",
+      "gen_tokens": 640,
+      "tok_s": 22.8
+    }
+  ],
+  "native_model": "mlx-community/Qwen3-4B-4bit",
+  "native_on_math24": {
+    "strict_acc": 0.0,
+    "raw_acc": 0.0833,
+    "loop_rate": 1.0,
+    "median_tok_s": 56.7
+  },
+  "native_on_math500": {
+    "n": 30,
+    "strict_acc": 0.0,
+    "raw_acc": 0.0,
+    "loop_rate": 1.0,
+    "mean_tokens": 640.0,
+    "median_tok_s": 56.8,
+    "by_level": {
+      "L1": {
+        "n": 6,
+        "strict_acc": 0.0,
+        "raw_acc": 0.0,
+        "loop_rate": 1.0
+      },
+      "L2": {
+        "n": 6,
+        "strict_acc": 0.0,
+        "raw_acc": 0.0,
+        "loop_rate": 1.0
+      },
+      "L3": {
+        "n": 6,
+        "strict_acc": 0.0,
+        "raw_acc": 0.0,
+        "loop_rate": 1.0
+      },
+      "L4": {
+        "n": 6,
+        "strict_acc": 0.0,
+        "raw_acc": 0.0,
+        "loop_rate": 1.0
+      },
+      "L5": {
+        "n": 6,
+        "strict_acc": 0.0,
+        "raw_acc": 0.0,
+        "loop_rate": 1.0
+      }
+    }
+  },
+  "native_nothink_on_math24": {
+    "strict_acc": 0.75,
+    "raw_acc": 0.75,
+    "cap_rate": 0.0833,
+    "mean_tokens": 386.6,
+    "median_tok_s": 58.8
+  },
+  "native_nothink_on_math500": {
+    "n": 30,
+    "strict_acc": 0.6,
+    "raw_acc": 0.6,
+    "cap_rate": 0.3667,
+    "mean_tokens": 447.6,
+    "median_tok_s": 45.9,
+    "by_level": {
+      "L1": {
+        "n": 6,
+        "strict_acc": 0.8333,
+        "raw_acc": 0.8333,
+        "cap_rate": 0.1667
+      },
+      "L2": {
+        "n": 6,
+        "strict_acc": 0.8333,
+        "raw_acc": 0.8333,
+        "cap_rate": 0.0
+      },
+      "L3": {
+        "n": 6,
+        "strict_acc": 0.8333,
+        "raw_acc": 0.8333,
+        "cap_rate": 0.1667
+      },
+      "L4": {
+        "n": 6,
+        "strict_acc": 0.3333,
+        "raw_acc": 0.3333,
+        "cap_rate": 0.6667
+      },
+      "L5": {
+        "n": 6,
+        "strict_acc": 0.1667,
+        "raw_acc": 0.1667,
+        "cap_rate": 0.8333
+      }
+    }
+  },
+  "native_nothink_rows": [
+    {
+      "idx": 0,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "1",
+      "gold": "1",
+      "gen_tokens": 451,
+      "tok_s": 48.2
+    },
+    {
+      "idx": 1,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "2000",
+      "gold": "2000",
+      "gen_tokens": 169,
+      "tok_s": 46.6
+    },
+    {
+      "idx": 2,
+      "level": 1,
+      "subject": "Prealgebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "\\text{East}",
+      "gold": "\\text{east}",
+      "gen_tokens": 337,
+      "tok_s": 48.3
+    },
+    {
+      "idx": 3,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "10",
+      "gold": "10",
+      "gen_tokens": 362,
+      "tok_s": 47.0
+    },
+    {
+      "idx": 4,
+      "level": 1,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "-2,1",
+      "gen_tokens": 640,
+      "tok_s": 47.7
+    },
+    {
+      "idx": 5,
+      "level": 1,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "1",
+      "gold": "1",
+      "gen_tokens": 170,
+      "tok_s": 47.2
+    },
+    {
+      "idx": 6,
+      "level": 2,
+      "subject": "Geometry",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "4",
+      "gold": "4",
+      "gen_tokens": 385,
+      "tok_s": 48.0
+    },
+    {
+      "idx": 7,
+      "level": 2,
+      "subject": "Counting & Probability",
+      "clean": true,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": "840",
+      "gold": "1260",
+      "gen_tokens": 429,
+      "tok_s": 47.6
+    },
+    {
+      "idx": 8,
+      "level": 2,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "3",
+      "gold": "3",
+      "gen_tokens": 213,
+      "tok_s": 46.1
+    },
+    {
+      "idx": 9,
+      "level": 2,
+      "subject": "Prealgebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "12",
+      "gold": "12",
+      "gen_tokens": 278,
+      "tok_s": 44.2
+    },
+    {
+      "idx": 10,
+      "level": 2,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "12",
+      "gold": "12",
+      "gen_tokens": 586,
+      "tok_s": 48.0
+    },
+    {
+      "idx": 11,
+      "level": 2,
+      "subject": "Intermediate Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "16",
+      "gold": "16",
+      "gen_tokens": 263,
+      "tok_s": 47.5
+    },
+    {
+      "idx": 12,
+      "level": 3,
+      "subject": "Intermediate Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+      "gold": "x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+      "gen_tokens": 521,
+      "tok_s": 46.4
+    },
+    {
+      "idx": 13,
+      "level": 3,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "-128",
+      "gold": "-128",
+      "gen_tokens": 227,
+      "tok_s": 46.0
+    },
+    {
+      "idx": 14,
+      "level": 3,
+      "subject": "Prealgebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "2",
+      "gold": "2",
+      "gen_tokens": 396,
+      "tok_s": 45.8
+    },
+    {
+      "idx": 15,
+      "level": 3,
+      "subject": "Geometry",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "2",
+      "gold": "2",
+      "gen_tokens": 149,
+      "tok_s": 45.5
+    },
+    {
+      "idx": 16,
+      "level": 3,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "6 + 9i",
+      "gold": "6+9i",
+      "gen_tokens": 143,
+      "tok_s": 47.1
+    },
+    {
+      "idx": 17,
+      "level": 3,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "50",
+      "gen_tokens": 640,
+      "tok_s": 45.3
+    },
+    {
+      "idx": 18,
+      "level": 4,
+      "subject": "Prealgebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "116",
+      "gen_tokens": 640,
+      "tok_s": 41.2
+    },
+    {
+      "idx": 19,
+      "level": 4,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "81",
+      "gold": "81",
+      "gen_tokens": 491,
+      "tok_s": 45.1
+    },
+    {
+      "idx": 20,
+      "level": 4,
+      "subject": "Algebra",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "[-2, 7]",
+      "gold": "x \\in [-2,7]",
+      "gen_tokens": 382,
+      "tok_s": 45.8
+    },
+    {
+      "idx": 21,
+      "level": 4,
+      "subject": "Precalculus",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "\\frac{9}{256}",
+      "gen_tokens": 640,
+      "tok_s": 46.8
+    },
+    {
+      "idx": 22,
+      "level": 4,
+      "subject": "Precalculus",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "11 \\sqrt{5} + 11",
+      "gen_tokens": 640,
+      "tok_s": 40.5
+    },
+    {
+      "idx": 23,
+      "level": 4,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "(1,-16,-4,43)",
+      "gen_tokens": 640,
+      "tok_s": 41.9
+    },
+    {
+      "idx": 24,
+      "level": 5,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "\\{1\\pm\\sqrt{5},-2\\}",
+      "gen_tokens": 639,
+      "tok_s": 43.2
+    },
+    {
+      "idx": 25,
+      "level": 5,
+      "subject": "Geometry",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "145^\\circ",
+      "gen_tokens": 640,
+      "tok_s": 42.9
+    },
+    {
+      "idx": 26,
+      "level": 5,
+      "subject": "Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "\\$18.90",
+      "gen_tokens": 640,
+      "tok_s": 42.5
+    },
+    {
+      "idx": 27,
+      "level": 5,
+      "subject": "Intermediate Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "-1",
+      "gen_tokens": 640,
+      "tok_s": 45.2
+    },
+    {
+      "idx": 28,
+      "level": 5,
+      "subject": "Algebra",
+      "clean": false,
+      "raw_pass": false,
+      "strict_pass": false,
+      "pred": null,
+      "gold": "10",
+      "gen_tokens": 640,
+      "tok_s": 43.1
+    },
+    {
+      "idx": 29,
+      "level": 5,
+      "subject": "Counting & Probability",
+      "clean": true,
+      "raw_pass": true,
+      "strict_pass": true,
+      "pred": "1940",
+      "gold": "1940",
+      "gen_tokens": 436,
+      "tok_s": 43.2
+    }
+  ]
+}

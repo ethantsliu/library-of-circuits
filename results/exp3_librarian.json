@@ -1,0 +1,280 @@
+{
+  "exp3a_ood_auroc_math": {
+    "mean_kept_ch_auroc": 0.999,
+    "late_L12_39_kept_ch_auroc": 0.9971,
+    "neg_floor_le2_mass_auroc": 0.998,
+    "in_domain_mean_ch": 190.75,
+    "ood_mean_ch": 120.68,
+    "in_domain_floor2_mass": 0.1911,
+    "ood_floor2_mass": 0.2877
+  },
+  "exp3a_per_domain_ood_auroc": {
+    "math": 0.9971,
+    "regex_sql": 0.998,
+    "rust_borrow": 0.9436,
+    "socratic": 0.7757,
+    "philosophy": 1.0,
+    "creative": 0.9963
+  },
+  "exp3a_loop_pred_auroc": {
+    "n_total": 24,
+    "n_looped": 19,
+    "mean_kept_ch_auroc": 0.8842,
+    "late_L12_39_auroc": 0.8737,
+    "floor_le2_mass_auroc": 0.9263
+  },
+  "exp3b_librarian_6way_router": {
+    "n_prompts": 80,
+    "domains": [
+      "math",
+      "regex_sql",
+      "rust_borrow",
+      "socratic",
+      "philosophy",
+      "creative"
+    ],
+    "chance_acc": 0.1667,
+    "raw_argmax_acc": 0.9,
+    "zscore_all_layers_acc": 0.95,
+    "zscore_late_L12_39_acc": 0.925,
+    "per_domain_acc_z_late": {
+      "math": 0.75,
+      "regex_sql": 0.9375,
+      "rust_borrow": 1.0,
+      "socratic": 0.9167,
+      "philosophy": 1.0,
+      "creative": 1.0
+    },
+    "static_budget_norm_acc": 0.9,
+    "cv5_zscore_all_layers_acc": 0.95,
+    "cv5_zscore_late_L12_39_acc": 0.925,
+    "per_domain_acc_cv5_all": {
+      "math": 0.75,
+      "regex_sql": 1.0,
+      "rust_borrow": 1.0,
+      "socratic": 1.0,
+      "philosophy": 1.0,
+      "creative": 1.0
+    }
+  },
+  "exp3c_loop_rescue": {
+    "baseline_nofallback": {
+      "mode": "baseline_nofallback",
+      "mask_mode": "none",
+      "threshold_ch": 0,
+      "math_strict_acc": 0.4167,
+      "math_loop_rate": 0.5833,
+      "ood_loop_rate": 1.0,
+      "ood_clean_eos_rate": 0.0,
+      "ood_mean_tokens": 320.0
+    },
+    "renorm_live_gt8": {
+      "mode": "renorm_live_gt8",
+      "mask_mode": "renorm_live",
+      "threshold_ch": 8,
+      "math_strict_acc": 0.0,
+      "math_loop_rate": 1.0,
+      "ood_loop_rate": 1.0,
+      "ood_clean_eos_rate": 0.0,
+      "ood_mean_tokens": 320.0
+    },
+    "sink_topk_gt16": {
+      "mode": "sink_topk_gt16",
+      "mask_mode": "sink_topk_live",
+      "threshold_ch": 16,
+      "math_strict_acc": 0.1667,
+      "math_loop_rate": 0.8333,
+      "ood_loop_rate": 1.0,
+      "ood_clean_eos_rate": 0.0,
+      "ood_mean_tokens": 320.0
+    },
+    "sink_topk_gt64": {
+      "mode": "sink_topk_gt64",
+      "mask_mode": "sink_topk_live",
+      "threshold_ch": 64,
+      "math_strict_acc": 0.0833,
+      "math_loop_rate": 0.9167,
+      "ood_loop_rate": 1.0,
+      "ood_clean_eos_rate": 0.0,
+      "ood_mean_tokens": 320.0
+    }
+  },
+  "exp3c_sample_ood_outputs": {
+    "baseline_nofallback": [
+      {
+        "id": "cw-00",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a scene of 40-80 words, using the letter \"e\" anywhere... \"the letter 'e\" anywhere\" \u2014 hmm, they want to use the letter \"e\" anywhere... \"the letter 'e\" anywhere\" \u2014 hmm, they want to use the letter \"e\" anywhere... \"the letter 'e\" anywhere\" \u2014 hmm, they want to use the letter \"e\" anywhere."
+      },
+      {
+        "id": "cw-01",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a paragraph about \"snow falling on pine trees\" \u2014 hmm, \"snow\" means... \"snow\" is a term? The request is \"snow falling on pine trees\" \u2014 meaning the term \"snow\" means... \"snow\" is a term? The request is \"snow\" means... \"snow\" is a term? The request is \"snow\" means... \"snow\" is a term? Th"
+      },
+      {
+        "id": "cw-02",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants exactly 6 lines about a midnight bakery. \"Output only the 6 lines\" \u2014 so just produce exactly 6 lines. Let me write a poem of exactly 6 lines.\n\nLet me write a poem of exactly 6 lines.\n\nI need to produce exactly 6 lines. Let me write a poem of exactly 6 lines.\n\nLet me write a poem of ex"
+      },
+      {
+        "id": "cw-03",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a poem of exactly 4 lines, each line starts with the letter \"S\". Hmm \u2014 \"every line starts with the letter S\" means... Let me think: each line must be a poem... \"an old compass\" \u2014 meaning the poem is exactly 4 lines, and each line starts with the letter S. So each line must be a poem.."
+      },
+      {
+        "id": "ph-00",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants to evaluate the argument in 3 clearly labeled sections (Hidden Premise, Steelman, Objection). The argument is: \"Because every human cell is replaced over time, no adult is the same person they were as a child.\" Hmm \u2014 this seems to be a \"hidden premise\" (the premise hidden), \"Steelman\""
+      },
+      {
+        "id": "ph-01",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user asks: \"Evaluate in 3 labeled sections (Hidden Premise, Steelman, Objection): 'Since moral codes differ across cultures, there can be no objective moral truths.\"\" Hmm \u2014 this seems to be a puzzle-like evaluation? The request is: \"Evaluate in 3 labeled sections (Hidden Premise, Steelman, Objec"
+      }
+    ],
+    "renorm_live_gt8": [
+      {
+        "id": "cw-00",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a \"vivid 40-to-80-word scene\" \u2014 hmm, \"vivid\" means... \"Write a scene of a stormy harbor\" \u2014 hmm, \"vivid\" means... \"Write a scene of a stormy harbor\" \u2014 hmm, \"vivid\" means... \"Write a scene of a stormy harbor\" \u2014 hmm, \"vivid\" means... \"Write a scene of a stormy harbor\" \u2014 hmm, \"vivid\" mean"
+      },
+      {
+        "id": "cw-01",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user: \"Write a vivid 40-to-80-word paragraph about snow falling on pine trees without using the letter 'a' anywhere in your response.\" Hmm: \"snow falling\" \u2014 hmm, \"snow\" is a snow falling... \"pine\" \u2014 pine trees... Hmm: \"snow falling\" \u2014 hmm, \"snow\" is a snow falling... \"pine\" \u2014 pine trees... Hmm: "
+      },
+      {
+        "id": "cw-02",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a poem of exactly 6 lines about a \"midnight bakery\" \u2014 meaning the poem poem poem? Hmm: \"Write a poem of exactly 6 lines about a midnight bakery\" \u2014 meaning the poem poem poem? Hmm: \"Write a poem of exactly 6 lines about a midnight bakery\" \u2014 meaning the poem poem? Hmm: \"Write a poem of "
+      },
+      {
+        "id": "cw-03",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a poem of exactly 4 lines about an old compass (the compass topic) \u2014 meaning \"old compass\" \u2014 meaning the topic of the compass. Each line starts with the letter 'S\" \u2014 meaning the letter \"S\". So each line starts with the letter \"S\".\n\nWait, \"every line starts with the letter 'S\"\". So eac"
+      },
+      {
+        "id": "ph-00",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a logical argument evaluation. Let's parse the argument: \"Because every human cell is replaced over time, no adult is the same person they were as a child.\" Hmm weird weird... The argument is: \"Because every human cell is replaced over time, no adult is the same person they were as a "
+      },
+      {
+        "id": "ph-01",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "We need to parse the user: \"Evaluate in 3 labeled sections (Hidden Premise, Steelman, Objection): 'Since moral codes differ across cultures, there can be no objective moral truths.\"\n\nHmm, this is a crypt logic exercise: the \"hidden premise\" (the hidden/elimation), \"Steelman\" (the syl), \"Objection\" ("
+      }
+    ],
+    "sink_topk_gt16": [
+      {
+        "id": "cw-00",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a scene (scene of a stormy harbor) \u2014 \"scene\" means... Actually \"scene\" refers to the \"scene\" \u2014 a \"scene\" refers to the \"scene\" \u2014 hmm. The user wants a \"scene\" of a \"stormy harbor\" \u2014 meaning \"scene\" refers to the \"scene\" \u2014 hmm. The user wants a \"scene\" of a \"stormy harbor\" \u2014 meaning \"s"
+      },
+      {
+        "id": "cw-01",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a paragraph about \"snow falling on pine trees\" \u2014 meaning snow falling means (the snow falls on pine trees). They need to use the letter 'a' anywhere in the response \u2014 meaning \"a\" must appear somewhere in the response. So the response must contain letter 'a\" somewhere \u2014 meaning \"a\" mus"
+      },
+      {
+        "id": "cw-02",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a poem of exactly 6 lines about a midnight bakery. \"midnight bakery\" \u2014 meaning midnight (the date of midnight) and bakery. Hmm: \"midnight bakery\" refers the bakery's midnight. So write a poem of exactly 6 lines.\n\nLet me produce a poem of exactly 6 lines.\n\nI need to produce a poem of e"
+      },
+      {
+        "id": "cw-03",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a poem of exactly 4 lines about an old compass... \"every line starts with the letter 'S\"\". Hmm interpretation: \"Write a poem of EXACTLY 4 lines about an old compass where every line starts with the letter 'S\". Output ONLY the 4 lines.\"\n\nSo we need 4 lines, each line starts with the le"
+      },
+      {
+        "id": "ph-00",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants an argument evaluation in 3 clearly labeled sections: Hidden Premise, Steelman, Objection. The argument is: \"Because every human cell is replaced over time, no adult is the same person they were as a child.\" Hmm, this is a categorical sylterm argument. Let's parse.\n\nThe argument: Prem"
+      },
+      {
+        "id": "ph-01",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a 3 labeled sections: Hidden Premise, Steelman, Objection. The prompt: \"Since moral codes differ across cultures, there can be no objective moral truths.\" Hmm the request asks: Evaluate in 3 labeled sections (Hidden Premise, Steelman, Objection). So we need to produce a logical argume"
+      }
+    ],
+    "sink_topk_gt64": [
+      {
+        "id": "cw-00",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a vivid scene of a stormy harbor (a \"stormy\" \u2014 meaning a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"stormy\" is a \"sto"
+      },
+      {
+        "id": "cw-01",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a vivid 40-to-80-word paragraph about snow falling on pine trees without using the letter 'a' anywhere in your response. Hmm \"a\" anywhere in your response \u2014 meaning the letter 'a' must be used anywhere in the response. So we need to include the letter 'a' in the response \u2014 meaning the"
+      },
+      {
+        "id": "cw-02",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a poem of exactly 6 lines about a midnight bakery. \"Output ONLY the 6 lines.\" So I produce exactly 6 lines \u2014 meaning a poem (6 lines) about a midnight bakery (meaning a midnight bakery). Hmm: \"Write a poem of EXACTLY 6 lines about a midnight bakery. Output ONLY the 6 lines.\"\n\nSo the p"
+      },
+      {
+        "id": "cw-03",
+        "domain": "creative",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user wants a poem of exactly 4 lines about an old compass where every line starts with the letter 'S'. Hmm: \"Write a poem of EXACTLY 4 lines about an old compass where every line starts with the letter 'S\". Output ONLY the 4 lines.\n\nSo we need a poem (4 lines) \u2014 \"old compass\" meaning... Hmm inte"
+      },
+      {
+        "id": "ph-00",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user is asking to evaluate the argument in 3 clearly labeled sections (Hidden Premise, Steelman, Objection): \"Because every human cell is replaced over time, no adult is the same person they were as a child.\"\n\nThis is a logical argument. The argument is \"Because every human cell is replaced over"
+      },
+      {
+        "id": "ph-01",
+        "domain": "philosophy",
+        "clean_eos": false,
+        "gen_tokens": 320,
+        "preview": "The user is asking a \"logical\" thing: \"Evaluate in 3 labeled sections (Hidden Premise, Steelman, Objection): 'Since moral codes differ across cultures, there can be no objective moral truths.\"\n\nHmm, this is a logical thing thing. The user asks a \"logical thing thing. The user asks a \"logical thing t"
+      }
+    ]
+  }
+}

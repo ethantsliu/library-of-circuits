@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Large model weights, local drafts & media artifacts (do not commit to GitHub)
+weights/
+blog-draft/
+*.safetensors
+*.bin
+*.pt
+*.mp4
+*.wav
+results/*comparison*.png
